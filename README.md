@@ -18,7 +18,6 @@ rankings; license matters for commercial/redistribution use, so it's called out.
 | Skill | Author | License | Alyn | Status |
 |---|---|---|---|---|
 | `figma-generate-library` | OpenAI (official) | — | 74 | ➕ build a DS in Figma from code |
-| `brandkit` | plugin87 | — | 67 | ➕ DTCG tokens primitive→semantic→component, light/dark |
 | `better-colors` | boraoztunc | — | 66 | ➕ palette + contrast validation |
 | `migrate-design-system` | plugin87 | — | 67 | ➕ map tokens to/from Material/Apple/shadcn |
 | Refactoring UI | — | — | — | ✅ installed |
@@ -74,7 +73,6 @@ rankings; license matters for commercial/redistribution use, so it's called out.
 | Skill | Author | License | Alyn | Status |
 |---|---|---|---|---|
 | `accessibility` | affaan-m | — | 91 | ➕ design + audit, web/iOS/Android |
-| `a11y-audit` | plugin87 | — | 67 | ➕ criterion-referenced findings + severity |
 | `accessibility-engineering` | Addy Osmani | — | 91 | ➕ axe-core / pa11y remediation |
 
 ## ✨ Motion & micro-interactions
@@ -91,8 +89,7 @@ rankings; license matters for commercial/redistribution use, so it's called out.
 | Skill | Author | License | Alyn | Status |
 |---|---|---|---|---|
 | `ai-seo` | Corey Haines | — | 91 | ➕ get cited in AI answers, llms.txt |
-| `seo` | AgriciDaniel | **MIT** | 85 | ➕ full audit, schema, Core Web Vitals |
-| `seo-geo-by-resciencelab` | ReScienceLab | — | 71 | ➕ schema + AI-search optimization |
+| `seo-audit` / `seo-schema` | Anthropic skills | — | — | ✅ installed — technical SEO + structured data |
 
 ## 📣 Marketing & copy
 
