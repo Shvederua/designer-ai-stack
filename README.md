@@ -1,0 +1,144 @@
+# designer-ai-stack
+
+A working senior designer's AI skill stack — the agent skills, connectors, and
+reference sources I actually use to run web design, branding, print, UX, CRO,
+and SEO work for clients.
+
+Organized by domain. Each skill is marked **✅ installed** (in my local library)
+or **➕ recommended** (worth adding). Scores are [Alyn](https://alyn.dev)
+rankings; license matters for commercial/redistribution use, so it's called out.
+
+> Install any skill: `npx -y alyn-cli add <slug>`
+> Install a curated bundle: `npx -y alyn-cli add bundle:design` · `bundle:seo-geo`
+
+---
+
+## 🎨 Design systems & tokens
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `figma-generate-library` | OpenAI (official) | — | 74 | ➕ build a DS in Figma from code |
+| `brandkit` | plugin87 | — | 67 | ➕ DTCG tokens primitive→semantic→component, light/dark |
+| `better-colors` | boraoztunc | — | 66 | ➕ palette + contrast validation |
+| `migrate-design-system` | plugin87 | — | 67 | ➕ map tokens to/from Material/Apple/shadcn |
+| Refactoring UI | — | — | — | ✅ installed |
+| apple-design / material-design | — | — | — | ✅ installed |
+| **web-design-conventions** | DevOcean Design | MIT | — | ✅ my own ([repo](https://github.com/Shvederua/web-design-conventions)) |
+
+## 🧩 Figma → code
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `frontend-ui-engineering` | Addy Osmani | — | 91 | ➕ production UI, a11y, responsive |
+| `figma-integration` | plugin87 | — | 67 | ➕ two-way Figma Variables ↔ DTCG sync |
+| `figma-implement-design-by-tech-leads-club` | tech-leads-club | — | 71 | ➕ Figma nodes → code, 1:1 fidelity |
+| figma-use / figma-mastery | — | — | — | ✅ installed |
+| interface-design | Dammyjay93 | — | — | ✅ installed |
+
+## 🪪 Branding & logo
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `brand-identity-by-fatihaydost` | fatihaydost | **MIT** | 66 | ➕ logo+type+palette, measured (contrast, glyph coverage, font licenses) |
+| `brand-style-guide` | rampstackco | — | 68 | ➕ full brand guide: story→logo→applications→dos/don'ts |
+| Hallmark | — | — | — | ✅ installed |
+
+## 🖨️ Print (books, brochures, magazines)
+
+> ⚠️ Catalog is thin here — final CMYK / PDF-X export is done in CorelDRAW.
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `basic` | bergside | **MIT** | 57 | ➕ editorial grids for books/magazines |
+| `pdf` | Anthropic (official) | LICENSE.txt | 91 | ➕ PDF operations |
+
+## 🔍 UX research & usability
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `journey-map` | Owl-Listener | — | 70 | ➕ persona end-to-end journey maps |
+| `qual-quant-triangulation` | Owl-Listener | — | 73 | ➕ reconcile behavioral data vs user findings |
+| `design-review-by-plugin87` | plugin87 | — | 67 | ➕ audit vs Nielsen's 10 heuristics |
+| `prototype-by-plugin87` | plugin87 | — | 67 | ➕ fidelity ladder + usability scripts |
+| UX Heuristics | — | — | — | ✅ installed |
+
+## 📈 CRO (ecommerce conversion)
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `page-cro` | borghei | MIT + Commons Clause | 71 | ➕ value prop, CTA hierarchy, social proof |
+| cro-review / cro-figma-redesign | Anthropic skills | — | — | ✅ installed |
+
+## ♿ Accessibility (WCAG 2.2 AA)
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `accessibility` | affaan-m | — | 91 | ➕ design + audit, web/iOS/Android |
+| `a11y-audit` | plugin87 | — | 67 | ➕ criterion-referenced findings + severity |
+| `accessibility-engineering` | Addy Osmani | — | 91 | ➕ axe-core / pa11y remediation |
+
+## ✨ Motion & micro-interactions
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `motion-design` | LottieFiles | **MIT** | 75 | ✅ installed — timing, easing, choreography |
+| `gsap-skills` | GreenSock | — | — | ✅ installed |
+| `make-interfaces-feel-better` | jakubkrehel | — | — | ✅ installed |
+| emilkowalski skills | emilkowalski | — | — | ✅ installed |
+
+## 🔎 SEO & AI-visibility (GEO)
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `ai-seo` | Corey Haines | — | 91 | ➕ get cited in AI answers, llms.txt |
+| `seo` | AgriciDaniel | **MIT** | 85 | ➕ full audit, schema, Core Web Vitals |
+| `seo-geo-by-resciencelab` | ReScienceLab | — | 71 | ➕ schema + AI-search optimization |
+
+## 📣 Marketing & copy
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `copywriting` | Corey Haines | — | 91 | ➕ page copy, headline diagnosis |
+| `marketing-psychology` | Corey Haines | — | 91 | ➕ biases, mental models, persuasion |
+
+## 🖼️ Image generation & banners
+
+| Skill | Author | License | Alyn | Status |
+|---|---|---|---|---|
+| `image` | Corey Haines | — | 91 | ➕ routing: generate / design / photograph |
+| `banner-design` | nextlevelbuilder | **MIT** | 86 | ➕ banners for social/ads/hero/print |
+| impeccable | Anthropic skills | — | — | ✅ installed |
+| design-taste-frontend | Leonxlnx | — | 87 | ✅ installed |
+| high-end-visual-design | — | — | — | ✅ installed |
+| redesign-existing-projects | — | — | — | ✅ installed |
+
+---
+
+## 🔌 Connectors (MCP)
+
+| Tool | Use |
+|---|---|
+| **Figma MCP** | design ↔ code, variables, Code Connect |
+| **Magnific** | default image processing, generation, stock search |
+| **Gemini / Nano Banana** (Anythingmcp) | image gen/edit via own Gemini key |
+| **Context7** | up-to-date library/API docs (any stack) |
+| **Metricool** | client Instagram/SMM analytics |
+| **Microsoft Clarity** | session-replay / CRO behavior (Claude Code only) |
+| **Alyn** | skill discovery — 6,000+ ranked skills |
+
+## 📚 Reference sources
+
+Hero/landing swipe: [Supahero](https://supahero.io) · [godly.website](https://godly.website) ·
+[landdding](https://landdding.com) · [wonderlist](https://wonderlist.design)
+· Mobile motion: [60fps.design](https://60fps.design) · Footers:
+[footer.design](https://footer.design) · Icons:
+[Rune Icons](https://runeicons.com/icons) (Apache 2.0) · Fonts in logos:
+[fontinlogo](https://fontinlogo.com)
+
+---
+
+## About
+
+Curated by **DevOcean Design** — [Behance](https://www.behance.net/ShvederUA).
+A living list; skills are third-party and belong to their authors — check each
+skill's license before redistribution.
