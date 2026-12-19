@@ -82,7 +82,13 @@ rankings; license matters for commercial/redistribution use, so it's called out.
 | `motion-design` | LottieFiles | **MIT** | 75 | ✅ installed — timing, easing, choreography |
 | `gsap-skills` | GreenSock | — | — | ✅ installed |
 | `make-interfaces-feel-better` | jakubkrehel | — | — | ✅ installed |
-| emilkowalski skills | emilkowalski | — | — | ✅ installed |
+| `animate` | emilkowalski | **MIT** | — | ✅ installed — web animation (easing, timing) |
+| `animation-vocabulary` | emilkowalski | **MIT** | — | ➕ term glossary for precise motion briefs |
+| `find-animation-opportunities` | emilkowalski | **MIT** | — | ➕ scan UI for where motion belongs |
+| `improve-animations` | emilkowalski | **MIT** | — | ➕ audit motion across the whole app |
+| `review-animations` | emilkowalski | **MIT** | — | ➕ critique animation in a single diff |
+
+> emilkowalski/skills is a bundle (~12). `animate-expo` (React Native), `pick-ui-library` (React) and a duplicate `apple-design` are skipped as out-of-stack. Install all: `npx skills add emilkowalski/skills`
 
 ## 🔎 SEO & AI-visibility (GEO)
 
@@ -128,9 +134,15 @@ rankings; license matters for commercial/redistribution use, so it's called out.
 Hero/landing swipe: [Supahero](https://supahero.io) · [godly.website](https://godly.website) ·
 [landdding](https://landdding.com) · [wonderlist](https://wonderlist.design)
 · Mobile motion: [60fps.design](https://60fps.design) · Footers:
-[footer.design](https://footer.design) · Icons:
-[Rune Icons](https://runeicons.com/icons) (Apache 2.0) · Fonts in logos:
+[footer.design](https://footer.design) · Fonts in logos:
 [fontinlogo](https://fontinlogo.com)
+
+**Icons:** [Rune Icons](https://runeicons.com/icons) (Apache 2.0, 900+, 5 styles) ·
+[MingCute](https://www.mingcute.com) (Apache 2.0, 3,300+, outline/filled + Figma plugin + Lottie)
+
+**Animated components & tools:** [ReactBits](https://reactbits.dev) (MIT + Commons Clause) —
+165+ free animated React components, plus Background Studio / Shape Magic / Texture Lab
+(export backgrounds, SVG clip-paths and image effects as video/image/code)
 
 ---
 
