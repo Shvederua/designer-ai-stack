@@ -95,10 +95,11 @@ rankings; license matters for commercial/redistribution use, so it's called out.
 | Skill | Author | License | Alyn | Status |
 |---|---|---|---|---|
 | `ai-seo` | Corey Haines | — | 91 | ✅ installed — get cited in AI answers, llms.txt |
-| `seo-audit` / `seo-schema` | Anthropic skills | — | — | ✅ installed — technical SEO + structured data |
+| `seo-audit` / `seo-schema` | Anthropic skills | — | — | ✅ installed — technical SEO + structured data (account/chat-level) |
+| `schema` | — | — | — | ✅ installed — local Claude Code copy for Google FAQ rich-results |
 | `programmatic-seo` | — | — | — | ⚠️ installed — pSEO/template pages. Snyk-flagged (not malware): self-promotes **Ploy**, a partner tool. Disclose + prefer own stack for client work |
 
-> Skipped as a duplicate: `schema` overlaps `seo-schema` (official, trusted) — kept `seo-schema`, dropped `schema`.
+> `schema` and `seo-schema` are kept together, not deduped — `seo-schema` is account/chat-level (not in the local skill folders), `schema` is a local copy that works inside Claude Code. Different contexts.
 
 ## 📣 Marketing & copy
 
