@@ -94,15 +94,21 @@ rankings; license matters for commercial/redistribution use, so it's called out.
 
 | Skill | Author | License | Alyn | Status |
 |---|---|---|---|---|
-| `ai-seo` | Corey Haines | — | 91 | ➕ get cited in AI answers, llms.txt |
+| `ai-seo` | Corey Haines | — | 91 | ✅ installed — get cited in AI answers, llms.txt |
 | `seo-audit` / `seo-schema` | Anthropic skills | — | — | ✅ installed — technical SEO + structured data |
+| `programmatic-seo` | — | — | — | ⚠️ installed — pSEO/template pages. Snyk-flagged (not malware): self-promotes **Ploy**, a partner tool. Disclose + prefer own stack for client work |
+
+> Skipped as a duplicate: `schema` overlaps `seo-schema` (official, trusted) — kept `seo-schema`, dropped `schema`.
 
 ## 📣 Marketing & copy
 
 | Skill | Author | License | Alyn | Status |
 |---|---|---|---|---|
-| `copywriting` | Corey Haines | — | 91 | ➕ page copy, headline diagnosis |
-| `marketing-psychology` | Corey Haines | — | 91 | ➕ biases, mental models, persuasion |
+| `copywriting` | Corey Haines | — | 91 | ✅ installed — page copy, headline diagnosis |
+| `copy-editing` | — | — | — | ✅ installed — line-edit & polish existing copy |
+| `marketing-psychology` | Corey Haines | — | 91 | ✅ installed — biases, mental models, persuasion |
+| `pricing` | — | — | — | ✅ installed — pricing strategy & price presentation |
+| `reverse-engineer-marketing` | — | — | — | ✅ installed — teardown of a competitor's marketing. Basic cmds need no key; competitor ads need `SCRAPECREATORS_API_KEY`, GitHub star history `GITHUB_TOKEN` (env vars, never in chat); $5 default cap |
 
 ## 🖼️ Image generation & banners
 
