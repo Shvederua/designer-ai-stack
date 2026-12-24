@@ -67,11 +67,14 @@ rankings; license matters for commercial/redistribution use, so it's called out.
 |---|---|---|---|---|
 | `page-cro` | borghei | MIT + Commons Clause | 71 | ➕ value prop, CTA hierarchy, social proof |
 | cro-review / cro-figma-redesign | Anthropic skills | — | — | ✅ installed |
+| `postclick-*` | PPC.io | free | — | ✅ installed — ads landing CRO: message-match (ad↔page), fix-first, buyer objections, copy-rewrite, experiment brief. Works on pasted copy; paid builder optional |
 
 ## ♿ Accessibility (WCAG 2.2 AA)
 
 | Skill | Author | License | Alyn | Status |
 |---|---|---|---|---|
+| `a11y-check` | Anthropic skills | — | — | ✅ installed — WCAG 2.2 AA audit of a Figma selection or coded page |
+| Accessibility Quick Audit | Tim E. Neunzig | — | — | ✅ installed — live WCAG 2.1 AA browser audit (axe-core) + BFSG scope + PDF report (client deliverable) |
 | `accessibility` | affaan-m | — | 91 | ➕ design + audit, web/iOS/Android |
 | `accessibility-engineering` | Addy Osmani | — | 91 | ➕ axe-core / pa11y remediation |
 
